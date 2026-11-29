@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Akhileshwar Chandravanshi — animated binary portrait" width="100%"/>
+<img src="./assets/hero.svg" alt="Akhileshwar Chandravanshi — 3D developer at a desk, spinning, next to a terminal intro" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=39FF9F&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+MERN+Stack;Crafting+3D+web+experiences+with+Three.js;Real-time+apps+with+Socket.io;Turning+coffee+into+0s+and+1s+%E2%98%95" alt="Typing SVG"/></a>
 
@@ -22,7 +22,7 @@ const akhileshwar = {
   currently:  "building real-time & 3D web apps",
   practicing: ["LeetCode", "Codeforces"],
   learning:   "System Design",
-  funFact:    "my profile picture is literally made of 0s and 1s",
+  funFact:    "I turn coffee into commits",
 };
 ```
 
