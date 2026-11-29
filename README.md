@@ -5,6 +5,10 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=39FF9F&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+MERN+Stack;Crafting+3D+web+experiences+with+Three.js;Real-time+apps+with+Socket.io;Turning+coffee+into+0s+and+1s+%E2%98%95" alt="Typing SVG"/></a>
 
 <p>
+  <a href="https://akhileshwarchandravanshi063-source.github.io/portfolio.github.io/"><img src="https://img.shields.io/badge/View%20my%20Portfolio-%E2%86%92-0e7c5a?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="View my Portfolio" height="38"/></a>
+</p>
+
+<p>
   <img src="https://komarev.com/ghpvc/?username=akhileshwarchandravanshi063-source&label=Profile%20views&color=39ff9f&style=for-the-badge&labelColor=0d1117" alt="profile views"/>
   <a href="https://github.com/akhileshwarchandravanshi063-source?tab=followers"><img src="https://img.shields.io/github/followers/akhileshwarchandravanshi063-source?label=Followers&style=for-the-badge&color=00e0ff&labelColor=0d1117" alt="followers"/></a>
 </p>
